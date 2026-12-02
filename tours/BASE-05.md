@@ -4,7 +4,7 @@
 
 ## 目的
 
-SD-WAN Manager の AI Assistant と Cisco SD-WAN Analytics について、使うための条件と、見えるもの・見えないものを文書から確かめます。
+SD-WAN Manager の AI Assistant と Cisco SD-WAN Analytics について、使うための条件と、見えるもの・見えないものを、ドキュメントに書かれていることを読んで確かめます（画面は操作しません）。
 
 ## 流れ
 
