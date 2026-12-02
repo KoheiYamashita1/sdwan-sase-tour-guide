@@ -12,7 +12,7 @@ CSA へのトンネルが実際に張られている様子と CSA の画面は�
 
 | 手順 | やること | 確認すること | 確認 |
 |---|---|---|---|
-| 1 Policy Group を開く | **Configuration** > **Policy Groups** で `SHOW-AWS-SIA` を開く。付いている機器は、一覧の行の薄い文字「1 device」の右側の何も書かれていない場所をクリックして開く | Application priority と Secure Internet Access の 2 つの部品。付いている機器は C8KV-172 の 1 台 | 自己申告 |
+| 1 Policy Group を開く | **Configuration** > **Policy Groups** で `SHOW-AWS-SIA` を開く。付いている機器は、行をクリックして開き、右側の Associated の「1 device」を押して開く（押せないときは、その右側の何も書かれていない場所をクリック） | Application priority と Secure Internet Access の 2 つの部品。付いている機器は C8KV-172 の 1 台 | 自己申告 |
 | 2 通信を CSA に向ける Policy | Application Priority の表を読む | — | クイズ（CSA のトンネルに向けているもの） |
 
 ## 補足
