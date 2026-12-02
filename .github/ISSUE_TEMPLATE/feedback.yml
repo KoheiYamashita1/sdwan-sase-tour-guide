@@ -31,11 +31,12 @@ body:
         - BASE-03 役割ごとのアクセス制御
         - BASE-04 NWPI による通信の可視化
         - BASE-05 AI Assistant と Analytics
+        - BASE-06 SD-WAN の Policy Group
         - SCC-01 組織と製品を 1 つの画面で見る
         - SSE-01 SD-WAN から CSA への自動トンネル（SIA）
-        - SSE-02 Web 閲覧のカテゴリ制御
-        - SSE-03 クライアントレス ZTNA
-        - SSE-06 VRF（VPN ID）で CSA のポリシーを分ける
+        - SSE-02 クライアントレス ZTNA
+        - SSE-03 Web 閲覧のカテゴリ制御
+        - SSE-04 VRF（VPN ID）で CSA のポリシーを分ける
         - CCC-01 Cisco Cloud Control の AI で確かめる
     validations:
       required: true
@@ -59,11 +60,12 @@ body:
         - BASE-03 役割ごとのアクセス制御
         - BASE-04 NWPI による通信の可視化
         - BASE-05 AI Assistant と Analytics
+        - BASE-06 SD-WAN の Policy Group
         - SCC-01 組織と製品を 1 つの画面で見る
         - SSE-01 SD-WAN から CSA への自動トンネル（SIA）
-        - SSE-02 Web 閲覧のカテゴリ制御
-        - SSE-03 クライアントレス ZTNA
-        - SSE-06 VRF（VPN ID）で CSA のポリシーを分ける
+        - SSE-02 クライアントレス ZTNA
+        - SSE-03 Web 閲覧のカテゴリ制御
+        - SSE-04 VRF（VPN ID）で CSA のポリシーを分ける
         - CCC-01 Cisco Cloud Control の AI で確かめる
     validations:
       required: false

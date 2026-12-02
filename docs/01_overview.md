@@ -6,18 +6,18 @@ Cisco の製品をつないだ実機のショーケースを、体験ポータ�
 
 | 製品 | 役割 | 体験者の触り方 |
 |---|---|---|
-| Cisco Catalyst SD-WAN（SD-WAN Manager） | 拠点のルータを WAN でつなぎ、設定と監視をまとめて行う | 読み取り専用の利用者でログインし、画面を見る |
+| Cisco Catalyst SD-WAN（SD-WAN Manager） | 拠点のルータを WAN でつなぎ、設定と監視をまとめて行う | 読み取り専用のユーザー（ショーケース用ユーザー）でログインし、画面を見る |
 | Cisco Secure Access（CSA） | クラウドのセキュリティ。拠点のインターネット向けの通信を検査し、ZTNA で社内の端末に入れる | 管理画面には入らない。ZTNA の利用者側の入口から、自分の席の Windows に入る |
 | Security Cloud Control（SCC） | セキュリティ製品を組織ごとにまとめて見る管理画面 | 入らない。ツアーの画面のサンプルで見る |
 | Cisco Cloud Control（CCC） | シスコの製品をまとめ、AI Assistant や Inventory で製品をまたいで見る画面。SCC の組織がつながっている | 入らない。ツアーの画面のサンプルで見る |
 
-ツアーは全部で 11 本です。
+ツアーは全部で 12 本です。
 
 | 区分 | ツアー | 主に見るもの |
 |---|---|---|
-| SD-WAN の基本 | BASE-01〜05 | 設定の組み立て、オーバーレイの状態、権限、通信の可視化、AI Assistant と Analytics |
+| SD-WAN の基本 | BASE-01〜06 | 設定の組み立て、オーバーレイの状態、権限、通信の可視化、AI Assistant と Analytics、Policy Group |
 | SCC | SCC-01 | 組織と製品を 1 つの画面で見る |
-| SSE（Secure Access） | SSE-01〜03、SSE-06 | SD-WAN から CSA への自動トンネル、ZTNA で席に入る、Web のカテゴリ制御、SD-WAN の VRF（VPN ID）でポリシーを分ける |
+| SSE（Secure Access） | SSE-01〜04 | SD-WAN から CSA への自動トンネル、ZTNA で席に入る、Web のカテゴリ制御、SD-WAN の VRF（VPN ID）でポリシーを分ける |
 | CCC | CCC-01 | ここまでのツアーの結果と運用の状況を、AI に聞いて確かめる |
 
 ## 体験ポータルとツアーの仕組み
@@ -44,4 +44,4 @@ Cisco の製品をつないだ実機のショーケースを、体験ポータ�
 | ポータルで席（site-172 の Windows）をもらい、ブラウザから RDP で入る | 席で管理者の権限が要る操作、パスワードの変更 |
 | 席のブラウザで Web を開き、CSA で止まることを確かめる | CSA、SCC、CCC の管理画面に入る |
 
-SD-WAN Manager の利用者は、体験者みんなで使う共有の利用者です。パスワードは変えないでください。
+SD-WAN Manager のショーケース用ユーザーは、体験者みんなで使う共有のユーザーです。パスワードは変えないでください。
