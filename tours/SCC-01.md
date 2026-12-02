@@ -17,4 +17,4 @@ SCC は、シスコのセキュリティ製品を組織ごとにまとめて扱�
 
 ## 補足
 
-- 画面のサンプルは 2026-11-24 に撮ったものです。SSE-03 で使う Duo（Cisco Identity Intelligence + Cisco Duo Premier Service）は Services の表で Enabled になっています
+- 画面のサンプルは 2026-11-24 に撮ったものです。SSE-02 で使う Duo（Cisco Identity Intelligence + Cisco Duo Premier Service）は Services の表で Enabled になっています

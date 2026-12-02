@@ -15,7 +15,6 @@ SD-WAN Manager の AI Assistant と Cisco SD-WAN Analytics について、使う
 | 3 監視には Analytics | 説明を読む | — | クイズ（監視に要る追加の条件） |
 | 4 Analytics | 説明を読む（Overview、Sites、Applications） | — | クイズ（含まれるサブスクリプションの階層） |
 | 5 Analytics の対象 | 説明を読む（制限） | — | クイズ（SIG のトンネルの通信は集計されるか） |
-| 6 SCC の AI Assistant | SD-WAN Manager と SCC の AI Assistant の比較を読む | — | 自己申告 |
 
 ## 補足
 
