@@ -1,6 +1,6 @@
 # SSE-01 CORP の通信を SD-WAN から CSA へ自動トンネルで送る（SIA）
 
-- 時間: 15 分 / 前提: BASE-06 / 使う画面: SD-WAN Manager、ポータルの説明（CSA の画面のサンプル）
+- 時間: 15 分 / 前提: BASE-06 と FEAT-01（FEAT-01 のツアーはまだ無い） / 使う画面: SD-WAN Manager、ポータルの説明（CSA の画面のサンプル）
 
 ## 目的
 
