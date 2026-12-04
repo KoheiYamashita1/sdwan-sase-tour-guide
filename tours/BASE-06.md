@@ -1,6 +1,7 @@
 # BASE-06 SD-WAN の Policy Group で通信の行き先を決める
 
 - 時間: 10 分 / 前提: BASE-01 / 使う画面: SD-WAN Manager
+- 区分: 必須
 
 ## 目的
 
