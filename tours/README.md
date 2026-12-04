@@ -16,7 +16,7 @@
 | [SSE-02](SSE-02.md) | クライアントレス ZTNA で拠点の端末に入る | 15 分 | ポータル、Duo、席の Windows |
 | [SSE-03](SSE-03.md) | Web 閲覧のカテゴリ制御 | 15 分 | 席の Windows の Edge、ポータル |
 | [SSE-04](SSE-04.md) | SD-WAN から渡した VRF で CSA の Web のポリシーを分ける | 20 分 | 席の Windows の Edge（2 つの席）、ポータル |
-| [SSE-07](SSE-07.md) | 危険なファイルは、端末に着く前に CSA が止める | 15 分 | 席の Windows の Edge、ポータル |
+| [SSE-07](SSE-07.md) | 危険なファイルは、端末に着く前に CSA が止める | 12 分 | 席の Windows の Edge、ポータル |
 | [SSE-08](SSE-08.md) | VPN なしで、ブラウザだけで社内の Web アプリに入る | 14 分 | ポータル、手元のブラウザ、Duo |
 | [CCC-01](CCC-01.md) | Cisco Cloud Control の AI でツアーの結果と運用の状況を確かめる | 20 分 | ポータルの画面のサンプル |
 
