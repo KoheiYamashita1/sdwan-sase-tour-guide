@@ -1,6 +1,7 @@
 # SSE-09 拠点の SaaS の通信を、ゲートウェイの拠点から CSA に出す（Cloud OnRamp for SaaS）
 
 - 時間: 15 分 / 前提: SSE-01、BASE-06 / 使う画面: SD-WAN Manager、ポータルの説明（CSA の画面のサンプル）
+- 区分: 任意
 
 ## 目的
 

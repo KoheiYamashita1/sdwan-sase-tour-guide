@@ -1,6 +1,7 @@
 # SSE-04 SD-WAN から渡した VRF（VPN ID）で CSA の Web のポリシーを分ける
 
 - 時間: 20 分 / 前提: SSE-03 / 使う画面: ポータル、席の Windows の Edge（CORP の席と GUEST の席）
+- 区分: 任意
 
 ## 目的
 
