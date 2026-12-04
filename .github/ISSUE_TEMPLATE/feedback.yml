@@ -39,6 +39,7 @@ body:
         - SSE-04 VRF（VPN ID）で CSA のポリシーを分ける
         - SSE-07 危険なファイルを CSA が止める
         - SSE-08 VPN なしでブラウザから社内の Web アプリへ
+        - SSE-09 ゲートウェイの拠点から CSA に出す（Cloud OnRamp for SaaS）
         - CCC-01 Cisco Cloud Control の AI で確かめる
     validations:
       required: true
@@ -70,6 +71,7 @@ body:
         - SSE-04 VRF（VPN ID）で CSA のポリシーを分ける
         - SSE-07 危険なファイルを CSA が止める
         - SSE-08 VPN なしでブラウザから社内の Web アプリへ
+        - SSE-09 ゲートウェイの拠点から CSA に出す（Cloud OnRamp for SaaS）
         - CCC-01 Cisco Cloud Control の AI で確かめる
     validations:
       required: false

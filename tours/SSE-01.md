@@ -13,7 +13,7 @@ Policy Group の中身と、通信を CSA に向ける Policy の読み方は、
 | 手順 | やること | 確認すること | 確認 |
 |---|---|---|---|
 | 1 トンネルとトラッカー | **Monitor** > **Devices** で、**Hostname** の列の `C8KV-172` をクリックし、上のタブの **Interfaces** で Tunnel16000001 と Tunnel16000002 を探す。右上の **View old version** で従来の表示にし、左のメニューの **Real Time** の **Device options** で **Endpoint Tracker Info** を選び、`DefaultTracker` を見る（Real Time は従来の表示にだけある） | トンネル 2 本とも up、トラッカーも up | クイズ（ふだん通信を運ぶトンネル） |
-| 2 CSA のトンネルグループ | 説明を読む（CSA の画面のサンプル） | — | 自己申告 |
+| 2 CSA のトンネルグループ | 説明を読む（CSA の画面のサンプル。いまは C8KV-172 と、SSE-09 で使う C8KV-173 の 2 つが並ぶ） | — | 自己申告 |
 | 3 端末から見た出口 | 説明を読む（端末 VM の送信元の IP） | — | クイズ（トンネルが 2 本とも落ちたとき） |
 | 4 CSA のアクティビティ | 説明を読む（CSA の Activity Search のサンプル） | — | 自己申告 |
 

@@ -5,7 +5,7 @@
 ## 目的
 
 Configuration Group は機器の設定を組み立てるもの（BASE-01）、Policy Group は機器を通る通信をどう扱うかを決めるものです。
-AWS の site-172 のルータ（C8KV-172）にだけ付いている Policy Group `SHOW-AWS-SIA` を開き、CORP（VPN 10）のインターネット向けの通信を CSA へのトンネルに向ける Policy の読み方を確かめます。
+AWS の site-172 のルータ（C8KV-172）に付いている Policy Group `SHOW-AWS-SIA` を開き、CORP（VPN 10）のインターネット向けの通信を CSA へのトンネルに向ける Policy の読み方を確かめます。
 CSA へのトンネルが実際に張られている様子と CSA の画面は、あとの SSE-01 で見ます。
 
 ## 流れ
@@ -18,4 +18,5 @@ CSA へのトンネルが実際に張られている様子と CSA の画面は�
 ## 補足
 
 - 体験用のアカウントは読み取り専用です。どこを押しても設定は変わりません
+- 一覧には `COR-CL`（C8KV-171）と `COR-GW`（C8KV-173）も並びます。Cloud OnRamp for SaaS 用の Policy Group で、中身は SSE-09 で見ます
 - Policy は SD-WAN Controller（vSmart）からデータポリシーとして site-172 にだけ配られます。経路を書き換えるのではなく、データポリシーで通信を CSA に向けています
