@@ -13,7 +13,7 @@ NWPI（Network-Wide Path Insight）は、拠点の端末の通信がどの機器
 |---|---|---|---|
 | 1 トレースの一覧 | **Tools** > **Network-Wide Path Insights** を開き、**Traces & Tasks** を押す | `BASE-04-site171` と `BASE-04-site172` が running で、View Insights がある | 自己申告 |
 | 2 追える通信 | 説明を読む（NWPI の制限） | — | クイズ（追えるプロトコル） |
-| 3 拠点どうし | `BASE-04-site171` の View Insights。10.171.10.100 から 10.172.10.101（seat-172-1。管理者が流した通信で、自分の席とは限らない）の 3389 の通信の View を押す | Path Visualization で端末、C8KV-171、C8KV-172、席がつながり、間に BIZ_INTERNET | 自己申告 |
+| 3 拠点どうし | `BASE-04-site171` の View Insights。10.171.10.100 から 10.172.10.101（seat-172-1。管理者が流した通信で、自分の席とは限らない。自分の席のアドレスではなく 10.172.10.101 のまま探す）の 3389 の通信の View を押す | Path Visualization で端末、C8KV-171、C8KV-172、席がつながり、間に BIZ_INTERNET | 自己申告 |
 | 4 ホップの表 | Flow readout の Overview と Routing Insight を見る | — | クイズ（Local Color の意味） |
 | 5 インターネット向け | `BASE-04-site172` の View Insights。宛先 443（www.cisco.com）の通信の View を押す | Routing Insight で Path Decided By が data policy、Final Path が SSE TUNNEL | 自己申告 |
 | 6 アプリの見分け | Applications のタブと説明を読む | — | クイズ（App Visibility を有効にすると何が起きるか） |
