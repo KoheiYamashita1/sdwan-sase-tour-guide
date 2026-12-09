@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>SD-WAN / SASE 体験ツアー 案内メール（{{NAME}}さん）</title>
+<!--
+  体験者への案内メールのひな形。render.py で {{NAME}} {{START}} {{END}} {{SENDER}} を埋めて使う。
+  ツアーの本数、所要時間、順番、短く回す組み合わせは docs/02_agenda.md と docs/06_completion.md に合わせる
+  （2026-12-09 の時点: 全 15 本、約 196 分。必須は BASE-01、BASE-06、SSE-01、SSE-02 の 4 本で約 50 分、クリアすれば修了）。
+  ツアーが増減したら、この文面も直す。
+  資格情報は書かない（ポータルのトップページに出る）。
+-->
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif; background: #f3f4f6; margin: 0; padding: 24px; color: #1f2937; }
+  .toolbar { max-width: 760px; margin: 0 auto 16px; display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .toolbar button { font-size: 14px; padding: 8px 14px; border: 1px solid #0b6cb5; background: #0b6cb5; color: #fff; border-radius: 6px; cursor: pointer; }
+  .toolbar button.sub { background: #fff; color: #0b6cb5; }
+  .toolbar span { font-size: 13px; color: #6b7280; }
+  .subject { max-width: 760px; margin: 0 auto 16px; background: #fff; border: 1px solid #d1d5db; border-radius: 8px; padding: 12px 16px; font-size: 15px; }
+  .subject b { color: #6b7280; font-weight: normal; margin-right: 8px; }
+  .mail { max-width: 760px; margin: 0 auto; background: #fff; border: 1px solid #d1d5db; border-radius: 8px; padding: 28px 32px; }
+</style>
+</head>
+<body>
+
+<div class="toolbar">
+  <button id="copy-subject" class="sub">件名をコピー</button>
+  <button id="copy-body">本文をコピー（書式付き）</button>
+  <span id="status"></span>
+</div>
+
+<div class="subject"><b>件名</b><span id="subject-text">【ご案内】SD-WAN / SASE 体験ツアーのご参加について</span></div>
+
+<div class="mail" id="mail-body">
+<div style="font-family: -apple-system, 'Hiragino Sans', 'Yu Gothic', Meiryo, sans-serif; font-size: 14px; line-height: 1.8; color: #1f2937;">
+
+<p style="margin: 0 0 12px;">{{NAME}}さん</p>
+
+<p style="margin: 0 0 12px;">
+{{SENDER}}です。<br>
+SD-WAN / SASE 体験ツアーへのご参加ありがとうございます。<br>
+当日までにご確認いただきたいことをまとめました。
+</p>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #0b6cb5; padding-left: 8px;">ご利用期間と所要時間</h3>
+<ul style="margin: 0 0 12px; padding-left: 22px;">
+  <li>{{START}} 〜 {{END}} の間、いつでもお一人で進めていただけます（期間を過ぎるとアカウントは自動で消えます）</li>
+  <li><b>必須の 4 本（BASE-01、BASE-06、SSE-01、SSE-02、約 50 分）をクリアすれば修了です。</b>準備を入れて 1 時間ほどです</li>
+  <li>ほかの 11 本は任意で、時間に合わせて足してください。全部で 15 本、合計で約 196 分です（準備と休憩を入れて、3 時間 45 分ほど）</li>
+  <li>任意を足すなら、BASE-02 → SSE-03 → SSE-07 の順がおすすめです</li>
+</ul>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #0b6cb5; padding-left: 8px;">体験できること</h3>
+<p style="margin: 0 0 8px;">実機の Cisco 製品をつないだショーケースを、ブラウザだけで体験していただきます。</p>
+<ul style="margin: 0 0 12px; padding-left: 22px;">
+  <li><b>Cisco Catalyst SD-WAN</b>：設定の組み立て、拠点どうしのトンネルの状態、権限、通信の可視化（NWPI）、AI Assistant と Analytics、Policy Group による通信の行き先の制御</li>
+  <li><b>Cisco Secure Access</b>：SD-WAN から Secure Access への自動トンネル（SIA）、ブラウザだけで拠点の端末に入るクライアントレス ZTNA、Web のカテゴリ制御、SD-WAN の VRF（VPN ID）ごとに分けた Web のポリシー、危険なファイルを端末に着く前に止める仕組み、VPN なしで社内の Web アプリに入る仕組み、拠点の SaaS の通信をゲートウェイの拠点から出す Cloud OnRamp for SaaS</li>
+  <li><b>Security Cloud Control</b>：組織と製品を 1 つの画面で見る</li>
+  <li><b>Cisco Cloud Control</b>：AI に聞いて、ツアーの結果と運用の状況を確かめる</li>
+</ul>
+<p style="margin: 0 0 12px;">どれも読み取り専用のアカウントで操作します。設定を変えることはありません。</p>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #0b6cb5; padding-left: 8px;">事前にお届けするもの</h3>
+<ol style="margin: 0 0 12px; padding-left: 22px;">
+  <li><b>体験ポータルの招待メール</b><br>
+    送信元は no-reply@verificationemail.com（Amazon Cognito）で、仮のパスワードが書いてあります。<br>
+    届かないときは、迷惑メールのフォルダをご確認ください。</li>
+  <li><b>体験者向けのガイド</b>（README.md から順に読んでください。GitHub のアカウントが無くても読めます）<br>
+    <a href="https://github.com/KoheiYamashita1/sdwan-sase-tour-guide" style="color: #0b6cb5;">https://github.com/KoheiYamashita1/sdwan-sase-tour-guide</a></li>
+</ol>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #0b6cb5; padding-left: 8px;">ご準備いただくもの</h3>
+<ul style="margin: 0 0 12px; padding-left: 22px;">
+  <li>PC とブラウザ（Chrome か Edge）。ソフトを入れる必要はありません</li>
+  <li>画面を 2 つ並べられると進めやすいです（ポータルの手順と、SD-WAN Manager や席の画面）</li>
+  <li>（任意）Cursor などの AI エージェントに上のガイドを読ませると、案内役としてツアーを最後まで進めてくれます<br>
+    頼み方の例：上のガイドの URL を貼ってから「このリポジトリを読んで、SD-WAN / SASE 体験ツアーを最初から案内してください」</li>
+</ul>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #0b6cb5; padding-left: 8px;">当日の流れ</h3>
+<ol style="margin: 0 0 12px; padding-left: 22px;">
+  <li>次の体験ポータルを開き、招待メールのメールアドレスと仮のパスワードでログインして、新しいパスワードを決めます<br>
+    <a href="https://showcase.cpocjp.com" style="color: #0b6cb5;">https://showcase.cpocjp.com</a></li>
+  <li>トップページの「SD-WAN Manager」の欄の URL を開き、欄に出る利用者名とパスワードでログインします<br>
+    自己署名の証明書のため警告が出ます。ブラウザの「詳細設定」から先に進んでください</li>
+  <li>ガイドのアジェンダの順にツアーを進めます。ポータルのトップページも「必須」と「任意」に分かれています<br>
+    必須：BASE-01 → BASE-06 → SSE-01 → SSE-02<br>
+    任意：BASE-02 → BASE-03 → BASE-04 → BASE-05 → SCC-01 → SSE-03 → SSE-04 → SSE-07 → SSE-08 → SSE-09 → CCC-01</li>
+  <li>SSE-02 の前に、トップページの「あなたの席」で「席をもらう」を押します。席の Windows にはブラウザから入ります（SSE-04 では、同じ欄に出る GUEST の席にも入ります）</li>
+  <li>必須の 4 本をクリアするとアンケート（5 問）が出ます。答えると、修了の資料（PoC / PoV の計画書）をダウンロードできます</li>
+</ol>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #d97706; padding-left: 8px;">お願い</h3>
+<ul style="margin: 0 0 12px; padding-left: 22px;">
+  <li>SD-WAN Manager と席のパスワードは変えないでください（参加者全員で使うアカウントです）</li>
+  <li>保存やデプロイができそうな画面になったら、操作を止めて担当者にご連絡ください</li>
+  <li>パスワードは、AI エージェントとの会話やチャットに貼らないでください</li>
+  <li>1 つの席を 2 人で同時に使わないでください</li>
+  <li>ガイドのリポジトリは公開されています。Issue に会社名、お名前、メールアドレスを書かないでください</li>
+</ul>
+
+<h3 style="margin: 24px 0 8px; font-size: 15px; border-left: 4px solid #0b6cb5; padding-left: 8px;">困ったとき</h3>
+<p style="margin: 0 0 12px;">
+担当者にお問い合わせください。<br>
+よくあることは、ガイドの docs/05_troubleshooting.md にまとめています。
+</p>
+
+<p style="margin: 24px 0 0;">
+当日はどうぞよろしくお願いいたします。<br>
+{{SENDER}}
+</p>
+
+</div>
+</div>
+
+<script>
+  const status = document.getElementById('status');
+  const flash = (msg) => { status.textContent = msg; setTimeout(() => { status.textContent = ''; }, 2500); };
+
+  document.getElementById('copy-subject').addEventListener('click', async () => {
+    await navigator.clipboard.writeText(document.getElementById('subject-text').textContent);
+    flash('件名をコピーしました');
+  });
+
+  document.getElementById('copy-body').addEventListener('click', async () => {
+    const node = document.getElementById('mail-body');
+    const html = node.innerHTML;
+    const text = node.innerText;
+    try {
+      await navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], { type: 'text/html' }),
+        'text/plain': new Blob([text], { type: 'text/plain' })
+      })]);
+      flash('本文をコピーしました（書式付き）');
+    } catch (e) {
+      const range = document.createRange();
+      range.selectNodeContents(node);
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      document.execCommand('copy');
+      flash('本文をコピーしました');
+    }
+  });
+</script>
+</body>
+</html>
